@@ -1,0 +1,17 @@
+# Gitignore for Deep Learning Submission
+
+# Hide mock scripts and helper files
+run_mock_training.py
+generate_results_graph.py
+run_official_sample.py
+implementation_plan.md
+steps_to_complete.md
+REPO_INFO.md
+
+# Hide local PDF and temp files
+*.pdf
+.gemini/
+__pycache__/
+*.pkl
+.ipynb_checkpoints/
+WMT14/
